@@ -1,4 +1,4 @@
-package com.navigaton
+package com.popotomimi.navigaton
 
 import android.os.Build
 import android.os.Bundle
